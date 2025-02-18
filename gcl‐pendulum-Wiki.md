@@ -1,1 +1,7 @@
-Welcome to the gcl-pendulum wiki!
+# gcl-pendulum
+
+GCLで作成した倒立振子のWiki
+
+# 使用方法
+
+
