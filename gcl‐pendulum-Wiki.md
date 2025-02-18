@@ -103,3 +103,26 @@ dtparam=pwr_led_trigger=heartbeat
 sudo reboot
 ```
 
+
+## その他使用するかもしれないコマンド
+
+### C++コードのプロセスを終了
+
+```bash
+# 実行
+sudo /home/ubuntu/PENDULUM
+
+# 終了
+ps aux | grep PENDULUM
+sudo killall -9 PENDULUM
+sudo /home/ubuntu/PENDULUM_CLEANUP
+```
+
+### ボタン動作の内容を記述したファイルを実行
+
+```bash
+python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.py
+```
+
+`python`ではなく、`python3`を使用すること。
+`python`を使うと、GPIO ピンの ON/OFF が動作しなくなる。
