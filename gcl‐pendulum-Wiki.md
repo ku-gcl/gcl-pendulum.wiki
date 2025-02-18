@@ -104,9 +104,9 @@ sudo reboot
 ```
 
 
-## その他使用するかもしれないコマンド
+# その他使用するかもしれないコマンド
 
-### C++コードのプロセスを終了
+## C++コードのプロセスを終了
 
 ```bash
 # 実行
@@ -118,7 +118,7 @@ sudo killall -9 PENDULUM
 sudo /home/ubuntu/PENDULUM_CLEANUP
 ```
 
-### ボタン動作の内容を記述したファイルを実行
+## ボタン動作の内容を記述したファイルを実行
 
 ```bash
 python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.py
