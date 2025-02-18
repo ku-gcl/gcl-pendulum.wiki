@@ -128,16 +128,18 @@ python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.
 
 
 # 使用方法
-
 ## スイッチ動作
-* 黒ボタン（左）： GPIO9、SW1
-* 黄色ボタン（右）：GPIO10、SW2
-
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/d95460ff-b924-406c-ba38-786232969b6f/f0939f25-5bd5-4be0-8e7e-8a49a0e5cd5f/IMG_4214.jpeg" alt="IMG_4214.jpeg"></p>
-
 内容 | 動作
 -- | --
 黄色ボタンを2秒押す | 制御スタート
 振子動作中に黄色ボタンを押す | 振子プログラムを終了し、クリーンアップスクリプトを実行
 黄色ボタン＆黒ボタンの両方を2秒押す | システムのシャットダウン
+
+* 黒ボタン（左）： GPIO9、SW1
+* 黄色ボタン（右）：GPIO10、SW2
+
+![IMG_4214](https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694)
+
+
+
 
