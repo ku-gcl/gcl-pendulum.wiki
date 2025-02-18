@@ -52,6 +52,7 @@ sudo systemctl stop pendulum.service
 cd ~/gcl-pendulum
 sudo cp Tools/pigpiod.service /etc/systemd/system/pigpiod.service
 sudo systemctl daemon-reload
+sudo systemctl enable pigpiod.service
 ```
 
 
