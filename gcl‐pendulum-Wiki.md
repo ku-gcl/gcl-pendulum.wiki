@@ -20,6 +20,11 @@ cd ~/
 git clone https://github.com/ku-gcl/gcl-pendulum.git
 ```
 
+## TODO: 必要なライブラリのインストール
+- pigpiod
+- g++
+
+
 ## 自動起動スクリプトの設定
 
 ```bash
@@ -37,6 +42,22 @@ sudo systemctl status pendulum.service
 sudo systemctl start pendulum.service
 sudo systemctl stop pendulum.service
 ```
+
+
+## pigpiod.service を編集
+
+[pigpio Daemon の Option](https://abyz.me.uk/rpi/pigpio/pigpiod.html)
+
+```bash
+sudo touch /etc/systemd/system/pigpiod.service
+sudo nano /etc/systemd/system/pigpiod.service
+
+cd ~/gcl-pendulum
+sudo cp Tools/pigpiod.service /etc/systemd/system/pigpiod.service
+sudo systemctl daemon-reload
+```
+
+
 
 
 
@@ -80,46 +101,5 @@ dtparam=pwr_led_trigger=heartbeat
 
 ```bash
 sudo reboot
-```
-
-
-## pigpiod.service を編集
-
-[pigpio Daemon の Option](https://abyz.me.uk/rpi/pigpio/pigpiod.html)
-
-```bash
-sudo touch /etc/systemd/system/pigpiod.service
-sudo nano /etc/systemd/system/pigpiod.service
-```
-
-```
-[Unit]
-Description=Daemon required to control GPIO pins via pigpio
-[Service]
-#ExecStart=/usr/local/bin/pigpiod -l -m #Disable alerts
-ExecStart=/usr/local/bin/pigpiod -s 1 -m #Disable alerts
-ExecStop=/bin/systemctl kill pigpiod
-Type=forking
-
-[Install]
-WantedBy=multi-user.target
-```
-
-```
-[Unit]
-Description=Execution pendulum auto start script
-# After=network.target <-- 不要
-
-[Service]
-ExecStart=/usr/bin/python3 pendulum_auto_start_script.py
-WorkingDirectory=/home/ubuntu/pendulum_pj/pendulum_test
-
-[Install]
-WantedBy=multi-user.target
-```
-
-```bash
-sudo killall pigpiod
-sudo systemctl status pigpiod
 ```
 
