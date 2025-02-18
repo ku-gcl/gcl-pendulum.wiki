@@ -11,7 +11,7 @@ GCLで作成した倒立振子のWiki
 - pigpio
 
 
-# 初期設定
+# Setup
 
 ## クローン
 
@@ -124,3 +124,20 @@ python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.
 
 `python`ではなく、`python3`を使用すること。
 `python`を使うと、GPIO ピンの ON/OFF が動作しなくなる。
+
+
+
+# 使用方法
+
+## スイッチ動作
+* 黒ボタン（左）： GPIO9、SW1
+* 黄色ボタン（右）：GPIO10、SW2
+
+<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/d95460ff-b924-406c-ba38-786232969b6f/f0939f25-5bd5-4be0-8e7e-8a49a0e5cd5f/IMG_4214.jpeg" alt="IMG_4214.jpeg"></p>
+
+内容 | 動作
+-- | --
+黄色ボタンを2秒押す | 制御スタート
+振子動作中に黄色ボタンを押す | 振子プログラムを終了し、クリーンアップスクリプトを実行
+黄色ボタン＆黒ボタンの両方を2秒押す | システムのシャットダウン
+
