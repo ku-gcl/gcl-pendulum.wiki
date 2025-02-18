@@ -141,5 +141,7 @@ python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.
 ![IMG_4214](https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694)
 
 
+# 参考文献
+製作にあたっては、[トランジスタ技術2019年](https://toragi.cqpub.co.jp/tabid/892/Default.html)
 
 
