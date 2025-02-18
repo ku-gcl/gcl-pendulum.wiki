@@ -49,9 +49,6 @@ sudo systemctl stop pendulum.service
 [pigpio Daemon の Option](https://abyz.me.uk/rpi/pigpio/pigpiod.html)
 
 ```bash
-sudo touch /etc/systemd/system/pigpiod.service
-sudo nano /etc/systemd/system/pigpiod.service
-
 cd ~/gcl-pendulum
 sudo cp Tools/pigpiod.service /etc/systemd/system/pigpiod.service
 sudo systemctl daemon-reload
