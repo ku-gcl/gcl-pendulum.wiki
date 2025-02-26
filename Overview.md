@@ -1,4 +1,4 @@
-# gcl-pendulum
+# Overview
 
 GCLで作成した倒立振子のWiki
 
