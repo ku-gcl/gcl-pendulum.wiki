@@ -1,5 +1,7 @@
 # Overview
 - [Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)
+- [実験手順](https://github.com/ku-gcl/gcl-pendulum/wiki/Experiment)
+
 
 # Hardware
 
