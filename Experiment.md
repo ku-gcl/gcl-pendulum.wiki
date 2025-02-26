@@ -1,4 +1,4 @@
-# 実験手順
+
 
 ## ゲインの算出
 - simulationのPythonスクリプトを実行し、`gain.txt`を出力する
