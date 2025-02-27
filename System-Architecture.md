@@ -26,7 +26,8 @@ Raspberry Piは、ボタン動作を0.1秒おきに監視しており、もし�
 * 黒ボタン（左）： GPIO9、SW1
 * 黄色ボタン（右）：GPIO10、SW2
 
-![IMG_4214](https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694)
+<img src="https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694" width="70%" />
+
 
 
 ### 制御ループ
