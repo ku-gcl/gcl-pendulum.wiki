@@ -1,7 +1,7 @@
 # Overview
 - [Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)
-- [Experiment](https://github.com/ku-gcl/gcl-pendulum/wiki/Experiment)
-- [Architecture](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Architecture)
+- [Experiment Method](https://github.com/ku-gcl/gcl-pendulum/wiki/Experiment)
+- [System Architecture](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Architecture)
 - [Acknowledgments](https://github.com/ku-gcl/gcl-pendulum/wiki/Acknowledgments)
 
 
