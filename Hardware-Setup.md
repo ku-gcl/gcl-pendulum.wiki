@@ -58,12 +58,11 @@
 - I2Cプルアップを設定する：JP4~5はショートさせる
 - 電源を3V3に接続する：JP7をショートさせ、JP6とJP8はオープンのまま。
 
+JP4, 5, 7をショートさせる。
+
 > [!IMPORTANT]
 > [Rasperry Pi 3で9軸センサ(BMX055)を使う](https://qiita.com/hiro-han/items/ca881a6c76559af9f57a#%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%AE%E3%81%AF%E3%82%93%E3%81%A0%E3%81%A5%E3%81%91)にあるようにRaspberry Piでは内部でプルアップ/プルダウンされているようなので、JP4, 5のショートは必要ないかもしれない。
 
 
 <img src="https://github.com/user-attachments/assets/e37b8924-0536-474a-907c-963ddcff6fb1" width="30%" />
-
-JP4, 5, 7をショートさせる。
-
 <img src="https://github.com/user-attachments/assets/e10059ef-ae5b-45b3-a31d-eefb4d1e471b" width="30%" />
