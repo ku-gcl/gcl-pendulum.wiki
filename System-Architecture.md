@@ -2,7 +2,7 @@
 - システムの全体像を図で示す。
 
 
-## Control
+## 動作のフローチャート
 この倒立振子システムの制御のフローチャートを以下の図に示します。
 まず、Raspberry Piを起動すると、自動起動スクリプトが実行され、ボタン動作が有効化されます。
 なお、自動起動スクリプトは、`gcl-pendulum/Tools`内の
@@ -17,8 +17,19 @@ Raspberry Piは、ボタン動作を0.1秒おきに監視しており、もし�
 
 <img src="https://github.com/user-attachments/assets/030cad73-8982-4338-a1c2-3b88bbc60963" width="70%" />
 
+内容 | 動作
+-- | --
+黄色ボタンを2秒押す | 制御スタート
+振子動作中に黄色ボタンを押す | 振子プログラムを終了し、クリーンアップスクリプトを実行
+黄色ボタン＆黒ボタンの両方を2秒押す | システムのシャットダウン
 
-### Control Loop
+* 黒ボタン（左）： GPIO9、SW1
+* 黄色ボタン（右）：GPIO10、SW2
+
+![IMG_4214](https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694)
+
+
+### 制御ループ
 制御のブロック線図を以下の図に示します。
 
 <img src="https://github.com/user-attachments/assets/67f11278-5fc0-43e3-8b31-e7bbd3a34900" width="100%" />
