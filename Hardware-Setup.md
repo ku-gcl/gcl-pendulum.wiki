@@ -1,5 +1,5 @@
-## 参考文献
-[トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2)
+<!--## 参考文献
+[トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2)-->
 
 
 ## 部品リスト
