@@ -12,7 +12,7 @@
 ### Control Loop
 制御のブロック線図を以下の図に示します。
 
-<img src="https://github.com/user-attachments/assets/67f11278-5fc0-43e3-8b31-e7bbd3a34900" width="70%" />
+<img src="https://github.com/user-attachments/assets/67f11278-5fc0-43e3-8b31-e7bbd3a34900" width="100%" />
 
 
 
