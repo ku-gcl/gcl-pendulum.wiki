@@ -43,6 +43,12 @@
 
 <img src="https://github.com/user-attachments/assets/5a8f4d3c-9deb-470a-bbcc-2d8df0de8c94" width="30%" />
 
+
+### エンコーダの配線
+エンコーダのケーブルにコネクタを付けていきます。
+
+
+
 ### バッテリボックスの配線
 バッテリボックスのケーブルにコネクタピンを取り付けます。
 
@@ -66,3 +72,24 @@ JP4, 5, 7をショートさせる。
 
 <img src="https://github.com/user-attachments/assets/e37b8924-0536-474a-907c-963ddcff6fb1" width="30%" />
 <img src="https://github.com/user-attachments/assets/e10059ef-ae5b-45b3-a31d-eefb4d1e471b" width="30%" />
+
+
+## 回路の製作
+### 回路図
+<img src="https://github.com/user-attachments/assets/0400de1f-c2e2-44d7-8ab1-ab01819b1af0" width="50%" />
+
+
+### 回路のはんだ付け作業
+その他の部品は下の画像のようにはんだ付けしていきます。
+
+- LED（RED, YELLOW, GREEN）
+- コンデンサ
+- 抵抗
+- スイッチ（黒色x1、黄色x1）
+- BMX055
+- モータ・ドライバ
+- エンコーダのコネクタ（XHコネクタ）
+- ピンヘッダ（モータ用：2列x2、コンバータ用：4列x1、電源用：2列x1）
+- Raspberry PiのGPIO接続用のピンソケット（20x2）
+
+
