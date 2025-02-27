@@ -2,6 +2,7 @@
 [トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2)
 
 ```
+画像貼るときのHTML
 <img src="" width="50%" />
 ```
 
@@ -17,10 +18,10 @@
 - 使用するギア比は、`64.8:1`
 - シャフトは2本同梱されているが、両端に穴が空いているシャフトを使用
 
-<img src="https://github.com/user-attachments/assets/81876a8f-c7d5-43e4-973f-fbd6fcedd2d1" width="50%" />
-<img src="https://github.com/user-attachments/assets/708c4369-d520-4012-a6ba-5324a64714cf" width="50%" />
-<img src="https://github.com/user-attachments/assets/bc78db83-6f22-489d-966b-b5a8f7b8998a" width="50%" />
-<img src="https://github.com/user-attachments/assets/dfe345e5-9d74-4f07-b223-9c6b256f865f" width="50%" />
+<img src="https://github.com/user-attachments/assets/81876a8f-c7d5-43e4-973f-fbd6fcedd2d1" width="30%" />
+<img src="https://github.com/user-attachments/assets/708c4369-d520-4012-a6ba-5324a64714cf" width="30%" />
+<img src="https://github.com/user-attachments/assets/bc78db83-6f22-489d-966b-b5a8f7b8998a" width="30%" />
+<img src="https://github.com/user-attachments/assets/dfe345e5-9d74-4f07-b223-9c6b256f865f" width="30%" />
 
 ### エンコーダとギアボックスの接続
 ギアボックスのシャフトとエンコーダの接続にはカップリングを使用します。
@@ -32,22 +33,37 @@
 ### モータの配線
 以下の写真のようにモータ配線用のケーブルを27 cmの長さで2つ用意します。
 
-<img src="https://github.com/user-attachments/assets/f7a98fb4-90c1-4568-9230-bca2ede224d2" width="50%" />
+<img src="https://github.com/user-attachments/assets/f7a98fb4-90c1-4568-9230-bca2ede224d2" width="30%" />
 
 その後、ケーブルの先端にコンデンサを取り付けます。
 
-<img src="https://github.com/user-attachments/assets/21612e58-d82f-4ebb-b45d-4a08b7d33ba7" width="50%" />
+<img src="https://github.com/user-attachments/assets/21612e58-d82f-4ebb-b45d-4a08b7d33ba7" width="30%" />
 
 モータに取り付いているもとのケーブルを外し、新たにケーブルを配線します。
 
-<img src="https://github.com/user-attachments/assets/5a8f4d3c-9deb-470a-bbcc-2d8df0de8c94" width="50%" />
+<img src="https://github.com/user-attachments/assets/5a8f4d3c-9deb-470a-bbcc-2d8df0de8c94" width="30%" />
 
 ### バッテリボックスの配線
 バッテリボックスのケーブルにコネクタピンを取り付けます。
 
-<img src="https://github.com/user-attachments/assets/c452d49a-204d-4041-9523-ddc233c47009" width="50%" />
+<img src="https://github.com/user-attachments/assets/c452d49a-204d-4041-9523-ddc233c47009" width="30%" />
 
 コネクタのメスを取り付けたら完成です。
 
-<img src="https://github.com/user-attachments/assets/7432a636-696c-443d-a777-d42b810910de" width="50%" />
+<img src="https://github.com/user-attachments/assets/7432a636-696c-443d-a777-d42b810910de" width="30%" />
 
+### 9軸センサのセットアップ
+秋月のHPにある公式ドキュメント（[BMX055使用9軸センサーモジュール](https://akizukidenshi.com/catalog/g/g113010/)）より、
+- 各センサのアドレスは変更しない：JP1~3はオープンのまま
+- I2Cプルアップを設定する：JP4~5はショートさせる
+- 電源を3V3に接続する：JP7をショートさせ、JP6とJP8はオープンのまま。
+
+> [!IMPORTANT]
+> [Rasperry Pi 3で9軸センサ(BMX055)を使う](https://qiita.com/hiro-han/items/ca881a6c76559af9f57a#%E3%82%BB%E3%83%B3%E3%82%B5%E3%81%AE%E3%81%AF%E3%82%93%E3%81%A0%E3%81%A5%E3%81%91)にあるようにRaspberry Piでは内部でプルアップ/プルダウンされているようなので、JP4, 5のショートは必要ないかもしれない。
+
+
+<img src="https://github.com/user-attachments/assets/e37b8924-0536-474a-907c-963ddcff6fb1" width="30%" />
+
+JP4, 5, 7をショートさせる。
+
+<img src="https://github.com/user-attachments/assets/e10059ef-ae5b-45b3-a31d-eefb4d1e471b" width="30%" />
