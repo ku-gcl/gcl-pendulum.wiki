@@ -1,7 +1,53 @@
+## 参考文献
+[トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2)
+
+```
+<img src="" width="50%" />
+```
+
 ## 部品リスト
 
 
 ## 機械部品組み立て
+[トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2#%E3%82%AE%E3%82%A2%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)を参考に組み立てを行います。
 
+### ギアボックスの組み立て
+基本的に、商品に付属の説明書通りに組み立てます。
+以下の点に注意して、組み立ててください。
+- 使用するギア比は、`64.8:1`
+- シャフトは2本同梱されているが、両端に穴が空いているシャフトを使用
+
+<img src="https://github.com/user-attachments/assets/81876a8f-c7d5-43e4-973f-fbd6fcedd2d1" width="50%" />
+<img src="https://github.com/user-attachments/assets/708c4369-d520-4012-a6ba-5324a64714cf" width="50%" />
+<img src="https://github.com/user-attachments/assets/bc78db83-6f22-489d-966b-b5a8f7b8998a" width="50%" />
+<img src="https://github.com/user-attachments/assets/dfe345e5-9d74-4f07-b223-9c6b256f865f" width="50%" />
+
+### エンコーダとギアボックスの接続
+ギアボックスのシャフトとエンコーダの接続にはカップリングを使用します。
+エンコーダの径に対し、シャフトの径が細すぎるため、ギアボックスに付属しているナットを使用し、径を太くしてください。
+
+また、エンコーダとフレームの間には、クッションを敷くと、間がいい感じに埋まります。
 
 ## 電子部品組み立て
+### モータの配線
+以下の写真のようにモータ配線用のケーブルを27 cmの長さで2つ用意します。
+
+<img src="https://github.com/user-attachments/assets/f7a98fb4-90c1-4568-9230-bca2ede224d2" width="50%" />
+
+その後、ケーブルの先端にコンデンサを取り付けます。
+
+<img src="https://github.com/user-attachments/assets/21612e58-d82f-4ebb-b45d-4a08b7d33ba7" width="50%" />
+
+モータに取り付いているもとのケーブルを外し、新たにケーブルを配線します。
+
+<img src="https://github.com/user-attachments/assets/5a8f4d3c-9deb-470a-bbcc-2d8df0de8c94" width="50%" />
+
+### バッテリボックスの配線
+バッテリボックスのケーブルにコネクタピンを取り付けます。
+
+<img src="https://github.com/user-attachments/assets/c452d49a-204d-4041-9523-ddc233c47009" width="50%" />
+
+コネクタのメスを取り付けたら完成です。
+
+<img src="https://github.com/user-attachments/assets/7432a636-696c-443d-a777-d42b810910de" width="50%" />
+
