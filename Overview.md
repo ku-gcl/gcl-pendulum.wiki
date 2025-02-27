@@ -126,6 +126,8 @@ python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.
 
 
 # 参考文献
+この倒立振子開発プロジェクトでは、以下の文献を参考にさせていただきました。
+
 - [トランジスタ技術2019年7月号](https://toragi.cqpub.co.jp/tabid/892/Default.html)
 
 
