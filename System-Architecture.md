@@ -15,9 +15,7 @@ Raspberry Piは、ボタン動作を0.1秒おきに監視しており、もし�
 
 実験が終了し、Raspberry Piをシャットダウンさせたい場合は、黒と黄色のボタン両方を2秒以上押下することでシャットダウンすることができます。
 
-<img src="https://github.com/user-attachments/assets/69bc15d7-62a6-4f29-8cea-3b05bd8e40d0" width="70%" />
-
-![image](https://github.com/user-attachments/assets/030cad73-8982-4338-a1c2-3b88bbc60963)
+<img src="https://github.com/user-attachments/assets/030cad73-8982-4338-a1c2-3b88bbc60963" width="70%" />
 
 
 ### Control Loop
