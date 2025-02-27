@@ -125,21 +125,6 @@ python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.
 `python`を使うと、GPIO ピンの ON/OFF が動作しなくなる。
 
 
-
-# 使用方法
-## スイッチ動作
-内容 | 動作
--- | --
-黄色ボタンを2秒押す | 制御スタート
-振子動作中に黄色ボタンを押す | 振子プログラムを終了し、クリーンアップスクリプトを実行
-黄色ボタン＆黒ボタンの両方を2秒押す | システムのシャットダウン
-
-* 黒ボタン（左）： GPIO9、SW1
-* 黄色ボタン（右）：GPIO10、SW2
-
-![IMG_4214](https://github.com/user-attachments/assets/da937580-934d-4b9f-90a6-50280058c694)
-
-
 # 参考文献
 - [トランジスタ技術2019年7月号](https://toragi.cqpub.co.jp/tabid/892/Default.html)
 
