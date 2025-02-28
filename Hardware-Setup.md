@@ -110,7 +110,7 @@ Raspberry Piの穴位置とユニバーサルプレートの穴位置が合わ�
 
 使用したフレームのCADデータは[Download](https://github.com/ku-gcl/gcl-pendulum/wiki/Download)ページに置いています。
 
-<img src="https://github.com/user-attachments/assets/132e4938-7772-4b4b-8a49-e893fdb3227f" width="30%" />
+<img src="https://github.com/user-attachments/assets/132e4938-7772-4b4b-8a49-e893fdb3227f" width="50%" />
 
 ## 全体の組み立て
 ここまで終了したら、下の図のように全ての部品を組み上げていきます。
