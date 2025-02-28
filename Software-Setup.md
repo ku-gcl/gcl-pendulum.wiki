@@ -106,7 +106,7 @@ Description=Execution pendulum auto start script
 [Service]
 ExecStart=/usr/bin/python3 pendulum_auto_start_script.py
 # 下↓の「/home/ubuntu」の部分を自分のホームディレクトリに変更すること
-WorkingDirectory=**/home/ubuntu/**gcl-pendulum/Tools
+WorkingDirectory=/home/ubuntu/gcl-pendulum/Tools
 
 [Install]
 WantedBy=multi-user.target
