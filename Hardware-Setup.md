@@ -25,7 +25,8 @@
 また、組付けの際、エンコーダとフレームの間には、クッションを敷くといい感じ隙間が埋まります。
 
 <img src="https://github.com/user-attachments/assets/3ae1148f-a1d8-4c43-adcf-362d038612e2" width="30%" />
-<img src="https://github.com/user-attachments/assets/1bb68504-db7d-4029-bef8-6e5c99815575" width="30%" />
+<img src="https://github.com/user-attachments/assets/2d48db7d-1abc-4357-9901-a30773536496" width="30%" />
+
 
 
 
