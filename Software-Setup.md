@@ -84,17 +84,19 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 
 ### ホームディレクトリの変更
 
-#### Tools/pendulum.service
-まず、`Tools/pendulum.service`ファイルのユーザー名を以下の手順で変更してください。
-
-- 下記コマンドでホームディレクトリを確認します。
+下記コマンドでホームディレクトリを確認してください。
 
 ```
 cd && pwd
 # /home/ubuntu    ←これを使用
 ```
 
-- この時、pendulum.serviceの下記の部分を変更してください。
+このとき、ホームディレクトリが`/home/ubuntu`の場合は、特に何も行わなくて良いです。
+もし、ホームディレクトリが`/home/ubuntu`以外の場合は、以下の手順でプログラムの修正を行ってください。
+
+<details>
+<summary><h4>Tools/pendulum.serviceの修正</h4></summary>
+pendulum.serviceの下記の部分を変更してください。
 
 ```pendulum.service
 [Unit]
@@ -103,20 +105,35 @@ Description=Execution pendulum auto start script
 
 [Service]
 ExecStart=/usr/bin/python3 pendulum_auto_start_script.py
-# ↓の「/home/ubuntu」を確認したホームディレクトリに変更
+# 下↓の「/home/ubuntu」の部分を自分のホームディレクトリに変更すること
 WorkingDirectory=**/home/ubuntu/**gcl-pendulum/Tools
 
 [Install]
 WantedBy=multi-user.target
+```
+</details>
+
+
+<details>
+<summary><h4>Tools/pendulum_auto_start_script.pyの修正</h4></summary>
+
+Tools/pendulum_auto_start_script.pyの9行目あたりの`BASE_DIR`変数を修正してください。
 
 ```
+import time
+import RPi.GPIO as GPIO
+import os
+import subprocess
+import signal
 
-#### Tools/pendulum_auto_start_script.py
-
-```
+# you should set the location of the bin folder
+# Since the auto-start script is not executed with User=ubuntu, hardcode BASE_DIR as "/home/ubuntu".
+# 下↓の`/home/ubuntu`の部分を自分のホームディレクトリに変更すること。
 BASE_DIR = "/home/ubuntu/gcl-pendulum/bin/"
 ```
-の`/home/ubuntu`を自分のホームディレクトリに設定すること。
+</details>
+
+
 
 ### `setup.sh`の実行
 `setup.sh`を実行し、必要なライブラリをインストールするとともに、自動起動スクリプトを設定します。
