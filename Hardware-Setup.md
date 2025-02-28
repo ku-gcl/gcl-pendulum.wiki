@@ -51,7 +51,9 @@
 エンコーダのケーブルにコネクタを付けます。
 
 <img src="https://github.com/user-attachments/assets/14d2eb63-5c1f-4fc2-98d7-c2751158a946" width="30%" />
-<img src="https://github.com/user-attachments/assets/0284004d-3d34-4580-8a44-e99bada30670" width="30%" />
+<img src="https://github.com/user-attachments/assets/c5d067e8-6d8a-45a3-a268-7d1575a65ed2" width="30%" />
+<img src="https://github.com/user-attachments/assets/505ca8a1-8c9e-4709-ad30-5a52f546c237" width="30%" />
+
 
 
 
