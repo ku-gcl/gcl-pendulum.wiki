@@ -95,7 +95,9 @@ cd && pwd
 もし、ホームディレクトリが`/home/ubuntu`でない場合は、以下の手順でプログラムの修正を行ってください。
 
 <details>
-<summary><h4>Tools/pendulum.serviceの修正</h4></summary>
+<summary>ホームディレクトリの修正箇所</summary>
+
+#### 1. Tools/pendulum.serviceの修正
 pendulum.serviceの下記の部分を変更してください。
 
 ```pendulum.service
@@ -111,11 +113,8 @@ WorkingDirectory=/home/ubuntu/gcl-pendulum/Tools
 [Install]
 WantedBy=multi-user.target
 ```
-</details>
 
-
-<details>
-<summary><h4>Tools/pendulum_auto_start_script.pyの修正</h4></summary>
+#### 2. Tools/pendulum_auto_start_script.pyの修正
 
 Tools/pendulum_auto_start_script.pyの9行目あたりの`BASE_DIR`変数を修正してください。
 
@@ -131,6 +130,16 @@ import signal
 # 下↓の`/home/ubuntu`の部分を自分のホームディレクトリに変更すること。
 BASE_DIR = "/home/ubuntu/gcl-pendulum/bin/"
 ```
+
+#### 3. src/config.cppの修正
+src/config.cppの19行目あたりの`LOG_DATA_DIR`を修正してください。
+
+```src/config.cpp
+// フォルダ名は最後に"/"を付けること
+std::string LOG_DATA_DIR = "/home/ubuntu/gcl-pendulum/data/";
+```
+
+
 </details>
 
 
