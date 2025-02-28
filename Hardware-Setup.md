@@ -3,7 +3,7 @@
 
 
 ## 部品リスト
-
+<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vT4RMJWmlFbIGCZK-yxCNqvzzmcMYnKmtLEr4bv89vGQxALadpLbHT4vBQP7WkGfrU60LR3LP5KdjPt/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
 
 ## 機械部品組み立て
 [トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2#%E3%82%AE%E3%82%A2%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)を参考に組み立てを行います。
