@@ -51,8 +51,8 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 - 下記コマンドでホームディレクトリを確認します。
 
 ```
-ubuntu@ubuntu:~$ cd && pwd
-/home/ubuntu    ←これを使用
+cd && pwd
+# /home/ubuntu    ←これを使用
 ```
 
 - この時、pendulum.serviceの下記の部分を変更してください。
