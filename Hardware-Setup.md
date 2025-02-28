@@ -115,14 +115,15 @@ Raspberry Piの穴位置とユニバーサルプレートの穴位置が合わ�
 ## 全体の組み立て
 ここまで終了したら、下の図のように全ての部品を組み上げていきます。
 
-<img src="https://github.com/user-attachments/assets/521c8ad3-0f0c-4835-8464-809bfb7a1a19" width="50%" />
-<img src="https://github.com/user-attachments/assets/5a5692bc-7cc5-40c4-9ede-f35d19a058ef" width="50%" />
+<img src="https://github.com/user-attachments/assets/521c8ad3-0f0c-4835-8464-809bfb7a1a19" width="40%" />
+<img src="https://github.com/user-attachments/assets/5a5692bc-7cc5-40c4-9ede-f35d19a058ef" width="40%" />
 
 なお、Raspberry Piとフレームの間は、M3のナットを噛ませています。
 また、拡張基板を搭載できるように、スペーサ（高さ11 mm）を付けています。
+
 <img src="https://github.com/user-attachments/assets/1f17b970-33be-4fc2-a8bf-f46340318f05" width="50%" />
 
 Raspberry Piの上に拡張基板を搭載し、ナットで固定したら完成です。
 
-<img src="https://github.com/user-attachments/assets/009cbf06-7919-470c-9ea0-967a39ab7416" width="50%" />
-<img src="https://github.com/user-attachments/assets/d710cacc-a9ec-4b1b-ad44-b258d4d8454e" width="50%" />
+<img src="https://github.com/user-attachments/assets/009cbf06-7919-470c-9ea0-967a39ab7416" width="40%" />
+<img src="https://github.com/user-attachments/assets/d710cacc-a9ec-4b1b-ad44-b258d4d8454e" width="40%" />
