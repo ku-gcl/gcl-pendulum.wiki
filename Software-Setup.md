@@ -96,6 +96,29 @@ source Tools/setup.sh
 - C++コードのコンパイル
 
 
+## 電源ライトを点滅させるように変更
+
+```bash
+sudo nano /boot/firmware/config.txt
+```
+
+config.txt を編集
+
+```config.txt
+
+...
+
+# turn power LED into heartbeat
+dtparam=pwr_led_trigger=heartbeat
+
+```
+
+再起動
+
+```bash
+sudo reboot
+```
+
 
 
 
