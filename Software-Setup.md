@@ -82,7 +82,7 @@ cd ~/
 git clone https://github.com/ku-gcl/gcl-pendulum.git
 ```
 
-### ホームディレクトリの変更
+### ホームディレクトリの修正
 
 下記コマンドでホームディレクトリを確認してください。
 
@@ -91,8 +91,8 @@ cd && pwd
 # /home/ubuntu    ←これを使用
 ```
 
-このとき、ホームディレクトリが`/home/ubuntu`の場合は、特に何も行わなくて良いです。
-もし、ホームディレクトリが`/home/ubuntu`以外の場合は、以下の手順でプログラムの修正を行ってください。
+このとき、ホームディレクトリが`/home/ubuntu`の場合は、この後の修正を行う必要はありません。
+もし、ホームディレクトリが`/home/ubuntu`でない場合は、以下の手順でプログラムの修正を行ってください。
 
 <details>
 <summary><h4>Tools/pendulum.serviceの修正</h4></summary>
