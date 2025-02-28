@@ -86,7 +86,7 @@ JP4, 5, 7をショートさせる。
 <img src="https://github.com/user-attachments/assets/e10059ef-ae5b-45b3-a31d-eefb4d1e471b" width="30%" />
 
 
-## DRokレギュレータのセットアップ
+### DRokレギュレータのセットアップ
 レギュレータとして、DRokを使用する際は、別途セットアップが必要です。
 具体的には、以下の画像のように`IN+, IN-, OUT-, OUT+`の部分にピンヘッダをはんだ付けします。
 その後、左上の`5V`の部分をショートさせます。
@@ -98,7 +98,7 @@ JP4, 5, 7をショートさせる。
 DRokレギュレータの詳細は下記ページを参照してください。
 - [Mini Voltage Buck Regulator Board DC 12V to 5V Step Down Converter Reducer 2A Fixed Adjustable Volt Output Transformer](https://www.droking.com/10pcs-dc-buck-converter-5v-voltage-regulator)
 
-<img src="https://github.com/user-attachments/assets/da16b8e2-29f9-4daf-be08-a0b052389181" width="30%" />
+<img src="https://github.com/user-attachments/assets/da16b8e2-29f9-4daf-be08-a0b052389181" width="50%" />
 
 
 
