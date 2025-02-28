@@ -119,7 +119,7 @@ WantedBy=multi-user.target
 
 Tools/pendulum_auto_start_script.pyの9行目あたりの`BASE_DIR`変数を修正してください。
 
-```
+```Tools/pendulum_auto_start_script.py
 import time
 import RPi.GPIO as GPIO
 import os
