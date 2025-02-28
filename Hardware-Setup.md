@@ -47,11 +47,9 @@
 
 ### バッテリボックスの配線
 バッテリボックスのケーブルにコネクタピンを取り付けます。
-
-<img src="https://github.com/user-attachments/assets/c452d49a-204d-4041-9523-ddc233c47009" width="30%" />
-
 コネクタのメスを取り付けたら完成です。
 
+<img src="https://github.com/user-attachments/assets/c452d49a-204d-4041-9523-ddc233c47009" width="30%" />
 <img src="https://github.com/user-attachments/assets/7432a636-696c-443d-a777-d42b810910de" width="30%" />
 
 ### 9軸センサのセットアップ
@@ -78,6 +76,10 @@ JP4, 5, 7をショートさせる。
 ### 回路のはんだ付け作業
 その他の部品は下の画像のようにはんだ付けしていきます。
 
+<img src="https://github.com/user-attachments/assets/e99a01a2-5ad3-40a4-8f0f-6f5a5a194a93" width="30%" />
+<img src="https://github.com/user-attachments/assets/1dda4191-ef8e-4069-8a7c-5852218578b4" width="30%" />
+
+
 - LED（RED, YELLOW, GREEN）
 - コンデンサ
 - 抵抗
@@ -87,5 +89,16 @@ JP4, 5, 7をショートさせる。
 - エンコーダのコネクタ（XHコネクタ）
 - ピンヘッダ（モータ用：2列x2、コンバータ用：4列x1、電源用：2列x1）
 - Raspberry PiのGPIO接続用のピンソケット（20x2）
+
+
+## フレームの製作
+フレームは3Dプリンタで作成します。
+
+## 全体の組み立て
+ここまで終了したら、下の図のように全ての部品を組み上げていきます。
+
+<img src="https://github.com/user-attachments/assets/521c8ad3-0f0c-4835-8464-809bfb7a1a19" width="50%" />
+
+
 
 
