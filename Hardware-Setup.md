@@ -86,6 +86,23 @@ JP4, 5, 7をショートさせる。
 <img src="https://github.com/user-attachments/assets/e10059ef-ae5b-45b3-a31d-eefb4d1e471b" width="30%" />
 
 
+## DRokレギュレータのセットアップ
+レギュレータとして、DRokを使用する際は、別途セットアップが必要です。
+具体的には、以下の画像のように`IN+, IN-, OUT-, OUT+`の部分にピンヘッダをはんだ付けします。
+その後、左上の`5V`の部分をショートさせます。
+こうすることで、5Vへの降圧が可能となります。
+
+<img src="https://github.com/user-attachments/assets/a2263944-3889-427b-a277-071e899cfe98" width="30%" />
+<img src="https://github.com/user-attachments/assets/ef7aa2d2-3350-404c-b6d8-9226bed5c69e" width="30%" />
+
+DRokレギュレータの詳細は下記ページを参照してください。
+- [Mini Voltage Buck Regulator Board DC 12V to 5V Step Down Converter Reducer 2A Fixed Adjustable Volt Output Transformer](https://www.droking.com/10pcs-dc-buck-converter-5v-voltage-regulator)
+
+<img src="https://github.com/user-attachments/assets/da16b8e2-29f9-4daf-be08-a0b052389181" width="30%" />
+
+
+
+
 ## 回路の製作
 ### 回路図
 <img src="https://github.com/user-attachments/assets/0400de1f-c2e2-44d7-8ab1-ab01819b1af0" width="50%" />
@@ -136,11 +153,11 @@ Raspberry Piの上に拡張基板を搭載し、ナットで固定します。
 <img src="https://github.com/user-attachments/assets/009cbf06-7919-470c-9ea0-967a39ab7416" width="40%" />
 <img src="https://github.com/user-attachments/assets/d710cacc-a9ec-4b1b-ad44-b258d4d8454e" width="40%" />
 
-電源、コンバータ、エンコーダ、モータの配線を完了すれば、作業は完了です。
+電源、レギュレータ、エンコーダ、モータの配線を完了すれば、作業は完了です。
 今回は、左側のモータ（MOT 1）を上側のモータ・ドライバに、右側のモータ（MOT 2）を下側のモータ・ドライバに接続しました。
 試運転時にモータが逆方向に回転している場合は、モータ・ドライバの端子に挿す向きを変更し（赤白ケーブルを入れ替える）、調整してください。
 
-また、今回は5Vへの降圧コンバータとして`Tahmazo SVR3`を使用していますが、その他のコンバータを使用しても構いません。
+また、今回は5Vへの降圧レギュレータとして`Tahmazo SVR3`を使用していますが、その他のレギュレータを使用しても構いません。
 
 <img src="https://github.com/user-attachments/assets/926055a9-3525-4a1a-a88e-f02772516d8e" width="40%" />
 <img src="https://github.com/user-attachments/assets/55aed998-957b-4185-9564-ade92c88a72d" width="40%" />
