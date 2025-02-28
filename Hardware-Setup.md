@@ -22,8 +22,14 @@
 ### エンコーダとギアボックスの接続
 ギアボックスのシャフトとエンコーダの接続にはカップリングを使用します。
 エンコーダの径に対し、シャフトの径が細すぎるため、ギアボックスに付属しているナットを使用し、径を太くしてください。
+また、組付けの際、エンコーダとフレームの間には、クッションを敷くといい感じ隙間が埋まります。
 
-また、エンコーダとフレームの間には、クッションを敷くと、間がいい感じに埋まります。
+<img src="https://github.com/user-attachments/assets/3ae1148f-a1d8-4c43-adcf-362d038612e2" width="30%" />
+<img src="https://github.com/user-attachments/assets/1bb68504-db7d-4029-bef8-6e5c99815575" width="30%" />
+
+
+
+
 
 ## 電子部品組み立て
 ### モータの配線
@@ -41,7 +47,10 @@
 
 
 ### エンコーダの配線
-エンコーダのケーブルにコネクタを付けていきます。
+エンコーダのケーブルにコネクタを付けます。
+
+<img src="https://github.com/user-attachments/assets/14d2eb63-5c1f-4fc2-98d7-c2751158a946" width="30%" />
+<img src="https://github.com/user-attachments/assets/0284004d-3d34-4580-8a44-e99bada30670" width="30%" />
 
 
 
@@ -93,6 +102,12 @@ JP4, 5, 7をショートさせる。
 
 ## フレームの製作
 フレームは3Dプリンタで作成します。
+タミヤの[ユニバーサルプレートL（210×160mm）](https://www.tamiya.com/japan/products/70172/index.html)を使用しても良いのですが、
+Raspberry Piの穴位置とユニバーサルプレートの穴位置が合わないため、フレームは自作することとします。
+
+使用したフレームのCADデータは[Download](https://github.com/ku-gcl/gcl-pendulum/wiki/Download)ページに置いています。
+
+<img src="https://github.com/user-attachments/assets/132e4938-7772-4b4b-8a49-e893fdb3227f" width="30%" />
 
 ## 全体の組み立て
 ここまで終了したら、下の図のように全ての部品を組み上げていきます。
