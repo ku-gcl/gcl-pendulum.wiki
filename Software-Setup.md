@@ -84,13 +84,13 @@ source Tools/setup.sh
 
 `setup.sh`では、以下の操作を実行しています。
 - 必要なライブラリのインストール
- - ssh
- - net-tools
- - g++ make
- - pigpiod
+    - ssh
+    - net-tools
+    - g++ make
+    - pigpiod
 - 自動起動スクリプトの設定
- - pigpiod.service
- - pendulum.service（ボタン動作を監視するスクリプト）
+    - pigpiod.service
+    - pendulum.service（ボタン動作を監視するスクリプト）
 - C++コードのコンパイル
 
 
