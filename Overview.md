@@ -77,28 +77,6 @@ g++ -std=c++17 -o /home/ubuntu/gcl-pendulum/bin/PENDULUM /home/ubuntu/gcl-pendul
 ```
 
 
-## 電源ライトを点滅させるように変更
-
-```bash
-sudo nano /boot/firmware/config.txt
-```
-
-config.txt を編集
-
-```config.txt
-
-...
-
-# turn power LED into heartbeat
-dtparam=pwr_led_trigger=heartbeat
-
-```
-
-再起動
-
-```bash
-sudo reboot
-```
 
 
 # その他使用するかもしれないコマンド
