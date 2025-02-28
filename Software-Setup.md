@@ -38,12 +38,61 @@ DNS: 192.168.1.1
 
 ## プログラムのセットアップ
 ### プログラムのclone
-### ライブラリのインストール
-### shを実行して自動起動スクリプト設定
-    - pigpiod
-    - auto-start-pendulum
-    - （固定IPもいずれは自動で行いたい）
-### プログラムのコンパイル
+下記コマンドを実行し、プログラムをクローンします。
+
+```
+cd ~/
+git clone https://github.com/ku-gcl/gcl-pendulum.git
+```
+
+### ホームディレクトリの変更
+まず、`Tools/pendulum.service`ファイルのユーザー名を以下の手順で変更してください。
+
+- 下記コマンドでホームディレクトリを確認します。
+
+```
+ubuntu@ubuntu:~$ cd && pwd
+/home/ubuntu    ←これを使用
+```
+
+- この時、pendulum.serviceの下記の部分を変更してください。
+
+```pendulum.service
+[Unit]
+Description=Execution pendulum auto start script
+# After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 pendulum_auto_start_script.py
+# ↓の「/home/ubuntu」を確認したホームディレクトリに変更
+WorkingDirectory=**/home/ubuntu/**gcl-pendulum/Tools
+
+[Install]
+WantedBy=multi-user.target
+
+```
+
+
+### `setup.sh`の実行
+`setup.sh`を実行し、必要なライブラリをインストールするとともに、自動起動スクリプトを設定します。
+以下のコマンドで`setup.sh`を実行します。
+
+```
+cd ~/gcl-pendulum
+source Tools/setup.sh
+```
+
+`setup.sh`では、以下の操作を実行しています。
+- 必要なライブラリのインストール
+ - ssh
+ - net-tools
+ - g++ make
+ - pigpiod
+- 自動起動スクリプトの設定
+ - pigpiod.service
+ - pendulum.service（ボタン動作を監視するスクリプト）
+- C++コードのコンパイル
+
 
 
 
