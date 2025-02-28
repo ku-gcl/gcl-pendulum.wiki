@@ -95,8 +95,8 @@ JP4, 5, 7をショートさせる。
 
 こうすることで、5Vへの降圧が可能となります。
 
-<img src="https://github.com/user-attachments/assets/9bc7563a-f0b5-4d38-bf19-1a112476def2" width="30%" />
-<img src="https://github.com/user-attachments/assets/cef48bfc-c587-4e39-9948-1a4f0a45a23c" width="30%" />
+<img src="https://github.com/user-attachments/assets/9bc7563a-f0b5-4d38-bf19-1a112476def2" width="40%" />
+<img src="https://github.com/user-attachments/assets/cef48bfc-c587-4e39-9948-1a4f0a45a23c" width="40%" />
 
 DRokレギュレータの詳細は下記ページを参照してください。
 - [Mini Voltage Buck Regulator Board DC 12V to 5V Step Down Converter Reducer 2A Fixed Adjustable Volt Output Transformer](https://www.droking.com/10pcs-dc-buck-converter-5v-voltage-regulator)
