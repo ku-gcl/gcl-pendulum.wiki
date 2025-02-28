@@ -48,6 +48,8 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 ```
 
 ### ホームディレクトリの変更
+
+#### Tools/pendulum.service
 まず、`Tools/pendulum.service`ファイルのユーザー名を以下の手順で変更してください。
 
 - 下記コマンドでホームディレクトリを確認します。
@@ -74,6 +76,12 @@ WantedBy=multi-user.target
 
 ```
 
+#### Tools/pendulum_auto_start_script.py
+
+```
+BASE_DIR = "/home/ubuntu/gcl-pendulum/bin/"
+```
+の`/home/ubuntu`を自分のホームディレクトリに設定すること。
 
 ### `setup.sh`の実行
 `setup.sh`を実行し、必要なライブラリをインストールするとともに、自動起動スクリプトを設定します。
