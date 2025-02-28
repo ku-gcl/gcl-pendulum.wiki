@@ -39,6 +39,29 @@ DNS: 192.168.1.1
 
 
 ## プログラムのセットアップ
+## gitのインストール
+
+```
+sudo apt update
+sudo apt upgrade -y
+sudo apt install git
+```
+インストール後、以下のコマンドを実行します。
+ただし、YOUR_GIT_USERNAME, YOU_EMAILには自分の情報を入れてください。
+
+```
+git config --global user.name "YOUR_GIT_USERNAME"
+git config --global user.email "YOUR_EMAIL"
+```
+
+例
+
+```
+git config --global user.name "hoge"
+git config --global user.email "hoge@gmail.com"
+```
+
+
 ### プログラムのclone
 下記コマンドを実行し、プログラムをクローンします。
 
