@@ -123,7 +123,20 @@ Raspberry Piの穴位置とユニバーサルプレートの穴位置が合わ�
 
 <img src="https://github.com/user-attachments/assets/1f17b970-33be-4fc2-a8bf-f46340318f05" width="50%" />
 
-Raspberry Piの上に拡張基板を搭載し、ナットで固定したら完成です。
+Raspberry Piの上に拡張基板を搭載し、ナットで固定します。
 
 <img src="https://github.com/user-attachments/assets/009cbf06-7919-470c-9ea0-967a39ab7416" width="40%" />
 <img src="https://github.com/user-attachments/assets/d710cacc-a9ec-4b1b-ad44-b258d4d8454e" width="40%" />
+
+電源、コンバータ、エンコーダ、モータの配線を完了すれば、作業は完了です。
+今回は、左側のモータ（MOT 1）を上側のモータ・ドライバに、右側のモータ（MOT 2）を下側のモータ・ドライバに接続しました。
+試運転時にモータが逆方向に回転している場合は、モータ・ドライバの端子に挿す向きを変更し（赤白ケーブルを入れ替える）、調整してください。
+
+また、今回は5Vへの降圧コンバータとして`Tahmazo SVR3`を使用していますが、その他のコンバータを使用しても構いません。
+
+<img src="https://github.com/user-attachments/assets/926055a9-3525-4a1a-a88e-f02772516d8e" width="40%" />
+<img src="https://github.com/user-attachments/assets/55aed998-957b-4185-9564-ade92c88a72d" width="40%" />
+
+
+
+
