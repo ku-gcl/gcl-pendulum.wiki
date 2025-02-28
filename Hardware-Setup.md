@@ -118,8 +118,10 @@ Raspberry Piの穴位置とユニバーサルプレートの穴位置が合わ�
 <img src="https://github.com/user-attachments/assets/521c8ad3-0f0c-4835-8464-809bfb7a1a19" width="40%" />
 <img src="https://github.com/user-attachments/assets/5a5692bc-7cc5-40c4-9ede-f35d19a058ef" width="40%" />
 
-なお、Raspberry Piとフレームの間は、M3のナットを噛ませています。
-また、拡張基板を搭載できるように、スペーサ（高さ11 mm）を付けています。
+
+なお、Raspberry Piとフレームの間には、M3のナットを挟んでいます。
+また、拡張基板を搭載できるように、M3（高さ11 mm）のスペーサーを取り付けました。
+※Raspberry Piの穴はM3のスペーサーには小さすぎたため、ドリルで穴を広げています。
 
 <img src="https://github.com/user-attachments/assets/1f17b970-33be-4fc2-a8bf-f46340318f05" width="50%" />
 
