@@ -60,18 +60,18 @@ g++ -std=c++17 -o /home/ubuntu/gcl-pendulum/bin/PENDULUM /home/ubuntu/gcl-pendul
 
 ```bash
 # 実行
-sudo /home/ubuntu/PENDULUM
+sudo /home/ubuntu/gcl-pendulum/bin/PENDULUM
 
 # 終了
 ps aux | grep PENDULUM
 sudo killall -9 PENDULUM
-sudo /home/ubuntu/PENDULUM_CLEANUP
+sudo /home/ubuntu/gcl-pendulum/bin/PENDULUM_CLEANUP
 ```
 
 ## ボタン動作の内容を記述したファイルを実行
 
 ```bash
-python3 /home/ubuntu/pendulum_pj/pendulum_test/Tools/pendulum_auto_start_script.py
+python3 /home/ubuntu/gcl-pendulum/Tools/pendulum_auto_start_script.py
 ```
 
 `python`ではなく、`python3`を使用すること。
