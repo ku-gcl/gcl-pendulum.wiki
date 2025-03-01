@@ -8,7 +8,7 @@
 # Setup
 - [Hardware Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Hardware-Setup)
 - [Software Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup)
-- [動作確認](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Check)
+- [System Check](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Check)
 
 
 # Tools
