@@ -1,4 +1,4 @@
-## pigpioのセットアップについて
+# pigpioのセットアップ
 
 ## pigpioのデーモンのオプション
 pigpioのデーモン時のオプションについては[こちら](https://abyz.me.uk/rpi/pigpio/pigpiod.html)のページにまとめられています。
