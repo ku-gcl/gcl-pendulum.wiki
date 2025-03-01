@@ -47,3 +47,29 @@ Raspberry Piは、ボタン動作を0.1秒おきに監視しており、もし�
 ### 運動方程式など
 - オイラーラグランジュ方程式
 - 数式導出は、Overleafへのリンク or PDFを貼っておく
+
+
+## 各ファイルの説明
+
+フォルダ名 | ファイル名 | 内容
+-- | -- | --
+Tools | cleanup.sh | 実行停止
+  | pendulum_auto_start_script.py | 自動起動ファイル
+src | config.cpp | 変数定義
+  | csv_writer.cpp | csvにデータを書き込む処理
+  | encoder.cpp | エンコーダーの値取得
+  | kalman_filter.cpp | カルマンフィルタの初期化・センサ値の推定・更新
+  | main.cpp | メイン関数の定義
+  | matrix_operations.cpp | 行列演算の定義
+  | motor_control.cpp | モーター制御
+  | sensor.cpp | センサの初期化・センサ値取得
+
+## 実行周期
+
+スレッド関数 | 実行周期 | 説明 | code
+-- | -- | -- | -- 
+*rotary_encoder()* <br> (encoder.cpp)| 25us (0.025 ms) <br> *encoder_update_rate* | エンコーダによる車輪回転角の測定 | *std::this_thread::sleep_for(std::chrono::microseconds(encoder_update_rate));* | 
+*update_theta()* <br> (kalman_filter.cpp) | 2500us (2.5ms) <br> *th1_dura* | カルマンフィルタによる姿勢角の推定 | *std::this_thread::sleep_for(std::chrono::microseconds(th1_dura))* |  
+*main()* <br> (main.cpp) | 10ms <br> *feedback_dura* | カルマンフィルタによる全状態量の推定、制御 | *std::this_thread::sleep_for(std::chrono::milliseconds(feedback_dura))* |  
+
+
