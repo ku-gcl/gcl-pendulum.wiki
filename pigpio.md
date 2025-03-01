@@ -34,9 +34,11 @@ ExecStart=/usr/local/bin/pigpiod -s 1 -m #Disable alerts
 デフォルトでは、samplingが常にONですが、これをONにしていると、pigpiogaCPUを消費するらしいです。
 詳しくは以下の記事を参考にしてください。
 
-[pigpioがCPUを浪費している](https://qiita.com/girlfellfromsky/items/b577b03fe52d273b328f)
+> [pigpioがCPUを浪費している](https://qiita.com/girlfellfromsky/items/b577b03fe52d273b328f)
+> 
 > さて、こちらのpigpiodですがCPU使用率が常時5~7%と高止まりになっており、Google先生にお尋ねしたところ事例によっては15%食うこともあるようです。
   原因について簡単に書かせていただきますと、pigpiodは前述の「GPIOの入力をトリガーにする機能」のため常にGPIOの状態をサンプリングしており、そちらの処理がCPUを消費しているということのようです。（ソフトウェアPWMもこちらのサンプリングに基づいて行われていると思われます。）サンプリングはデフォルトで5μsという結構早いレートで行われており、CPUを食うのも納得なのですが私が使用しているのはhardware_PWM関数のみ、感度ビンビンのサンプリングなんて必要ありません。
+
 
 そこで、今回は`-m`オプションを指定しています。
 
@@ -88,8 +90,11 @@ void motor_driver_init(int pi) {
 
 <img src="https://github.com/user-attachments/assets/789fe559-19ed-44a6-acc5-ae135fd8971f" width="70%" />
 
-なお、PWM周波数を設定する際に参考になる記事があったので以下にしめします。
+なお、PWM周波数を設定する際に参考になる記事があったので以下に示します。
 
-[TB67H450FNGを使ってDCモーターを回す – 自作マイクロマウス研修(hayashi)[9]](https://rt-net.jp/mobility/archives/22803)
+> [TB67H450FNGを使ってDCモーターを回す – 自作マイクロマウス研修(hayashi)[9]](https://rt-net.jp/mobility/archives/22803)
+> 
 > モータードライバのデータシートに記載の制御ロジック周波数入力範囲が最大400kHzになっています。データシートのギリギリはあまり使用しないほうが良いので、最大値の8割を使用します。よってPWM信号の動作周波数は320kHzにします。
+
+ 
 
