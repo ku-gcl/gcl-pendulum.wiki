@@ -68,8 +68,8 @@ src | config.cpp | 変数定義
 
 スレッド関数 | 実行周期 | 説明 | code
 -- | -- | -- | -- 
-*rotary_encoder()* <br> (encoder.cpp)| 25us (0.025 ms) <br> *encoder_update_rate* | エンコーダによる車輪回転角の測定 | *std::this_thread::sleep_for(std::chrono::microseconds(encoder_update_rate));* | 
-*update_theta()* <br> (kalman_filter.cpp) | 2500us (2.5ms) <br> *th1_dura* | カルマンフィルタによる姿勢角の推定 | *std::this_thread::sleep_for(std::chrono::microseconds(th1_dura))* |  
-*main()* <br> (main.cpp) | 10ms <br> *feedback_dura* | カルマンフィルタによる全状態量の推定、制御 | *std::this_thread::sleep_for(std::chrono::milliseconds(feedback_dura))* |  
+*rotary_encoder()* <br> (encoder.cpp)| 25us (0.025 ms) <br> *encoder_update_rate* | エンコーダによる車輪回転角の測定 | std::this_thread::sleep_for(std::chrono::microseconds(encoder_update_rate)); | 
+*update_theta()* <br> (kalman_filter.cpp) | 2500us (2.5ms) <br> *th1_dura* | カルマンフィルタによる姿勢角の推定 | std::this_thread::sleep_for(std::chrono::microseconds(th1_dura)); |  
+*main()* <br> (main.cpp) | 10ms <br> *feedback_dura* | カルマンフィルタによる全状態量の推定、制御 | std::this_thread::sleep_for(std::chrono::milliseconds(feedback_dura)); |
 
 
