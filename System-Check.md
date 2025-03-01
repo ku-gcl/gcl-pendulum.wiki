@@ -23,6 +23,8 @@ https://github.com/user-attachments/assets/7329b096-d355-4474-a32a-6d7a81d264f0
 
 
 
+***
+
 ### 制御終了
 1. 黄色ボタンを押すと制御が終了します。
 1. Raspberry Piをシャットダウンする場合は、黄色ボタンと黒色ボタンを同時に2秒間押し続けます。
