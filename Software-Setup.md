@@ -97,7 +97,18 @@ cd && pwd
 <details>
 <summary>ホームディレクトリの修正箇所</summary>
 
-#### 1. Tools/pendulum.serviceの修正
+#### src/config.cppの修正
+src/config.cppの19行目あたりの`BASE_DIR`を修正してください。
+
+```src/config.cpp
+// フォルダ名は最後に"/"を付けること
+const std::string BASE_DIR = "/home/ubuntu/gcl-pendulum";   // ←この/home/ubuntuの部分を自分のホームディレクトリに変更
+const std::string LOG_DATA_DIR = BASE_DIR + "/data/";
+const std::string PARAM_DATA_DIR = BASE_DIR + "/param/gain.txt";
+
+```
+
+<!-- #### 1. Tools/pendulum.serviceの修正
 pendulum.serviceの下記の部分を変更してください。
 
 ```pendulum.service
@@ -130,18 +141,13 @@ import signal
 # 下↓の`/home/ubuntu`の部分を自分のホームディレクトリに変更すること。
 BASE_DIR = "/home/ubuntu/gcl-pendulum/bin/"
 ```
-
-#### 3. src/config.cppの修正
-src/config.cppの19行目あたりの`LOG_DATA_DIR`を修正してください。
-
-```src/config.cpp
-// フォルダ名は最後に"/"を付けること
-std::string LOG_DATA_DIR = "/home/ubuntu/gcl-pendulum/data/";
-```
+-->
 
 
 </details>
 
+
+***
 
 
 ### `setup.sh`の実行
