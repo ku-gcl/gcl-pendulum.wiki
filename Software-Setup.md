@@ -209,10 +209,9 @@ C++プログラムを変更したら、コンパイルし直さないといけ�
 変更後は以下のコマンドを実行し、再度コンパイルし直してください。
 
 ```
-cd ~/gcl-pendulum
-mkdir -p bin
-g++ -std=c++17 -o ~/gcl-pendulum/bin/PENDULUM ~/gcl-pendulum/src/*.cpp -lpigpiod_if2 -lrt -pthread
-g++ -o ~/gcl-pendulum/bin/PENDULUM_CLEANUP ~/gcl-pendulum/Tools/cleanup.cpp -lpigpiod_if2 -lrt
+sudo mkdir -p /usr/local/bin/gcl-pendulum
+sudo g++ -std=c++17 -o /usr/local/bin/gcl-pendulum/PENDULUM ~/gcl-pendulum/src/*.cpp -lpigpiod_if2 -lrt -pthread
+sudo g++ -o /usr/local/bin/gcl-pendulum/PENDULUM_CLEANUP ~/gcl-pendulum/Tools/cleanup.cpp -lpigpiod_if2 -lrt
 ```
 
 
