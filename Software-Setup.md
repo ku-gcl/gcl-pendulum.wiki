@@ -1,6 +1,7 @@
-## 要件
-- Ubuntu 20.04 running on Raspberry Pi 4B
-- with 32GB SD card
+## 使用するもの
+- Raspberry Pi 4 Model B
+- 32GB以上のmicro SD card
+    - 例: [SanDisk microSD 32GB](https://www.amazon.co.jp/dp/B0B21BXZ6V)
 
 ## Raspberry Piの初期設定
 ### UbuntuをSDカードにインストール
@@ -58,6 +59,8 @@ Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is he
 - [Raspberry PiにUbuntu 20.04をインストール](https://zenn.dev/karaage0703/articles/d99d874ff750d8)
 - [ubuntu22.04でインストール系のコマンドを実行するとこうなります](https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13270390473)
 
+***
+
 ### 固定IP化
 GCLの研究室のWi-Fiを使用する場合は、以下の設定で固定IP化することができる。
 
@@ -85,12 +88,14 @@ DNS: 192.168.1.1
 > [Raspberry pi ubuntu ip固定をする](https://qiita.com/saturnus141421356/items/f2984edaed7d6cf4462b)のように、netplanを使用し固定IP化する方法もあります。しかし、複数のWi-Fiを使用する場合、Wi-Fiごとに固定IPを設定したのですが、その方法が分からなかったため、今回はGUIを使用して固定IPを設定しました。
 
 ### SDバックアップイメージの作成方法
+TODO
 
-### SSH
+
 
 
 ## 開発環境のセットアップ
 ### VSCodeでのSSH
+[Visual Studio Code で Remote SSH する。](https://qiita.com/nlog2n2/items/1d1358f6913249f3e186)
 
 
 ## プログラムのセットアップ
