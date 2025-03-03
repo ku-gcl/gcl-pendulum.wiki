@@ -38,14 +38,14 @@ sudo apt install git
 インストール後、以下のコマンドを実行します。
 ただし、YOUR_GIT_USERNAME, YOU_EMAILには自分の情報を入れてください。
 
-```
+```bash
 git config --global user.name "YOUR_GIT_USERNAME"
 git config --global user.email "YOUR_EMAIL"
 ```
 
 例
 
-```
+```bash
 git config --global user.name "hoge"
 git config --global user.email "hoge@gmail.com"
 ```
@@ -54,7 +54,7 @@ git config --global user.email "hoge@gmail.com"
 ### プログラムのclone
 下記コマンドを実行し、プログラムをクローンします。
 
-```
+```bash
 cd ~/
 git clone https://github.com/ku-gcl/gcl-pendulum.git
 ```
@@ -63,7 +63,7 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 
 下記コマンドでホームディレクトリを確認してください。
 
-```
+```bash
 cd && pwd
 # /home/ubuntu    ←これを使用
 ```
@@ -131,7 +131,7 @@ BASE_DIR = "/home/ubuntu/gcl-pendulum/bin/"
 `setup.sh`を実行し、必要なライブラリをインストールするとともに、自動起動スクリプトを設定します。
 以下のコマンドで`setup.sh`を実行します。
 
-```
+```bash
 cd ~/gcl-pendulum
 source Tools/setup.sh
 ```
@@ -149,7 +149,7 @@ source Tools/setup.sh
 
 インストールが終了したら、以下のコマンドで再起動してください。
 
-```
+```bash
 sudo reboot
 ```
 
@@ -185,7 +185,7 @@ sudo reboot
 C++プログラムを変更したら、コンパイルし直さないといけません。
 変更後は以下のコマンドを実行し、再度コンパイルし直してください。
 
-```
+```bash
 sudo mkdir -p /usr/local/bin/gcl-pendulum
 sudo g++ -std=c++17 -o /usr/local/bin/gcl-pendulum/PENDULUM ~/gcl-pendulum/src/*.cpp -lpigpiod_if2 -lrt -pthread
 sudo g++ -o /usr/local/bin/gcl-pendulum/PENDULUM_CLEANUP ~/gcl-pendulum/Tools/cleanup.cpp -lpigpiod_if2 -lrt
