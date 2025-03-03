@@ -128,7 +128,9 @@ python3 calc_lqr_gain.py
 
 
 ## 実験
-- 黄ボタンを2秒長押しし、制御開始
+倒立振子の動作手順については、
+[動作確認](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Check)で説明しています。
+詳細はこちらのページをご覧ください。
 
 ## データのダウンロード
 - VSCodeのSSHでRaspberry Piにアクセスし、ログデータを取得する
