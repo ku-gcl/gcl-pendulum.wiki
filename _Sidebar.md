@@ -8,6 +8,7 @@
 
 # Setup
 - [Hardware Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Hardware-Setup)
+- [Raspberry Pi Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Raspberry-Pi-Setup)
 - [Software Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup)
 - [System Check](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Check)
 
