@@ -11,6 +11,9 @@
 #### 部品重量
 <img src="https://github.com/user-attachments/assets/6dd36e72-04a2-4b05-96fb-0289bd15d021" width="100%" />
 
+#### 各部品の仕様書
+[Google Driveを開く](https://drive.google.com/drive/folders/1ouM9lsm00lnCOdYLPxmjqf3VJjvTWldT?usp=sharing)
+
 ## 機械部品組み立て
 [トランジスタ技術７月号「倒立振子」の制作記録](https://qiita.com/Kosuke_Matsui/items/85969850da7209a465d2#%E3%82%AE%E3%82%A2%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AE%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)を参考に組み立てを行います。
 
