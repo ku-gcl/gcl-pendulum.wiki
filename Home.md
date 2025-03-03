@@ -1,5 +1,37 @@
 Welcome to the gcl-pendulum wiki!
+これは、GCLで作成した倒立振子のWikiです。
+
+<img src="https://github.com/ku-gcl/gcl-pendulum/blob/master/document/figure/pendulum.jpg" width="70%" />
 
 glc-pendulumの使用方法については、[Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)を参照してください。
 
-![pendulum image](https://github.com/ku-gcl/gcl-pendulum/blob/master/document/figure/pendulum.jpg)
+## 要件
+- Ubuntu 20.04 running on Raspberry Pi 4B
+- with 32GB SD card
+
+# Setup
+セットアップの詳細は、下記のページを参考にしてください。
+- [Hardware-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Hardware-Setup)
+- [Software-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup)
+
+## クローン
+
+```bash
+cd ~/
+git clone https://github.com/ku-gcl/gcl-pendulum.git
+```
+
+[こちら](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup#%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AE%E4%BF%AE%E6%AD%A3)
+のページを参考に`setup.sh`内のホームディレクトリの編集してください。
+その後、以下のセットアップスクリプトを実行。
+
+```bash
+source ~/gcl-pendulum/Tools/setup.sh
+```
+
+
+# 参考文献
+本プロジェクトでは、以下の文献を参考にさせていただきました。
+
+- [トランジスタ技術2019年7月号](https://toragi.cqpub.co.jp/tabid/892/Default.html)
+
