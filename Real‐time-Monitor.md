@@ -30,9 +30,9 @@
 
 `pendulum_udp.m`を実行した場合、以下のグラフが描画されます。
 
-<img src="https://github.com/user-attachments/assets/c9125be6-a33f-42f4-8511-9e6eaa1b3428" width="70%" />
+<img src="https://github.com/user-attachments/assets/c9125be6-a33f-42f4-8511-9e6eaa1b3428" width="100%" />
 
 `pendulum_udp_with2D.m`を実行した場合は、上のグラフと同時に以下のグラフも描画されます。
 
-<img src="https://github.com/user-attachments/assets/4b48f13d-957b-4aaa-93d8-2ea09aed19f5" width="70%" />
+<img src="https://github.com/user-attachments/assets/4b48f13d-957b-4aaa-93d8-2ea09aed19f5" width="100%" />
 
