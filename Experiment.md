@@ -125,7 +125,7 @@ python3 calc_lqr_gain.py
 
 </details>
 
-
+***
 
 ## 実験
 倒立振子の動作手順については、
@@ -144,8 +144,6 @@ python3 calc_lqr_gain.py
 > [!IMPORTANT]
 > 制御終了するには、黄色ボタンを1回押してください。すぐ停止します。
 
-***
-
 ### 制御終了
 1. 黄色ボタンを押すと制御が終了します。
 1. Raspberry Piをシャットダウンする場合は、黄色ボタンと黒色ボタンを同時に2秒間押し続けます。
@@ -153,10 +151,12 @@ python3 calc_lqr_gain.py
 1. Raspberry Piの赤色LEDの点滅が常時点灯に変わったら、完全にシャットダウンした合図です。
 1. RPiとMotorスイッチをOFFにして全て終了です。
 
+***
 
 
-## データのダウンロード
-- VSCodeのSSHでRaspberry Piにアクセスし、ログデータを取得する
+## ログデータのダウンロード
+- VSCodeのSSHでRaspberry Piにアクセスし、ログデータを取得します。
+- データはCSV形式で出力されます。
 
 
 
