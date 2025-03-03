@@ -1,7 +1,131 @@
-
-
 ## ゲインの算出
-- simulationのPythonスクリプトを実行し、`gain.txt`を出力する
+gcl-pendulumのメインコードでは、ゲインを`gcl-pendulum/param/gain.json`から読み込みます。
+`gain.json`の出力は下の操作で行います。
+
+### 1. 極配置法の場合
+まず、`gcl-pendulum/Tools/simulation/calc_pole_gain.py`を開きます。
+そして、以下の部分に極を入力します。
+
+```calc_pole_gain.py
+# calc_pole_gain.py
+from InvertedPendulum import InvertedPendulum
+import numpy as np
+
+# 極を入力
+pole = np.array([0.994, 
+                 0.916, 
+                 0.94+0.0059496j,
+                 0.94-0.0059496j])
+```
+
+以下のコマンドでプログラムを実行すると、`param/gain.json`が出力されます。
+
+```bash
+cd ~/gcl-pendulum/Tools/simulation
+python3 calc_pole_gain.py
+```
+
+<details>
+<summary>出力されるgain.json</summary>
+
+```gain.json
+{
+    "type": "Pole",
+    "Eigenvalue": [
+        [
+            0.994,
+            0.0
+        ],
+        [
+            0.916,
+            0.0
+        ],
+        [
+            0.94,
+            0.0059496
+        ],
+        [
+            0.94,
+            -0.0059496
+        ]
+    ],
+    "Gain": [
+        34.490387823900065,
+        5.46495098813985,
+        0.12721639000343235,
+        0.4227701033329479
+    ]
+}
+```
+
+</details>
+
+
+### 2. LQRの場合
+
+まず、`gcl-pendulum/Tools/simulation/calc_lqr_gain.py`を開きます。
+そして、以下の部分に状態量に関する重み $Q$ と制御入力に関する重み $R$ を入力します。
+
+```calc_lqr_gain.py
+# calc_lqr_gain.py
+from InvertedPendulum import InvertedPendulum
+import numpy as np
+
+# LQR のパラメータ
+Q = np.diag([10, 10, 1, 1])
+R = 1.0
+```
+
+以下のコマンドでプログラムを実行すると、`param/gain.json`が出力されます。
+
+```bash
+cd ~/gcl-pendulum/Tools/simulation
+python3 calc_lqr_gain.py
+```
+
+<details>
+<summary>出力されるgain.json</summary>
+
+```gain.json
+{
+    "type": "LQR",
+    "Q": [
+        10,
+        10,
+        1,
+        1
+    ],
+    "R": 1.0,
+    "Eigenvalue": [
+        [
+            0.6515003045327351,
+            0.0
+        ],
+        [
+            0.9901635869481277,
+            0.0
+        ],
+        [
+            0.9439993837159053,
+            0.012100305707146384
+        ],
+        [
+            0.9439993837159053,
+            -0.012100305707146384
+        ]
+    ],
+    "Gain": [
+        94.05211882668395,
+        15.24690599379311,
+        0.7812727861745165,
+        1.2270230267847384
+    ]
+}
+```
+
+</details>
+
+
 
 ## 実験
 - 黄ボタンを2秒長押しし、制御開始
