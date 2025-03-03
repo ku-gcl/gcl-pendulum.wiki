@@ -1,5 +1,6 @@
 ## ログデータについて
-
+gcl-pendulumで記録されるログデータの中身は以下です。
+グラフ描画などの解析は[Analysis](https://github.com/ku-gcl/gcl-pendulum/wiki/Analysis)ページを参考にしてください。
 
 データ種類 | データ内容 | 単位
 -- | -- | --
