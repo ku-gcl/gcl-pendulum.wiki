@@ -1,3 +1,5 @@
+## Overview
+
 GCLで作成した倒立振子のWikiです。
 
 <img src="https://github.com/ku-gcl/gcl-pendulum/blob/master/document/figure/pendulum.jpg" width="70%" />
@@ -8,12 +10,13 @@ GCLで作成した倒立振子のWikiです。
 - Ubuntu 20.04 running on Raspberry Pi 4B
 - with 32GB SD card
 
-# Setup
+## Setup
 セットアップの詳細は、下記のページを参考にしてください。
-- [Hardware-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Hardware-Setup)
-- [Software-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup)
+1. [Hardware-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Hardware-Setup)
+1. [Raspberry-Pi-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Raspberry-Pi-Setup)
+1. [Software-Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup)
 
-## クローン
+### クローン
 
 ```bash
 cd ~/
@@ -28,8 +31,12 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 source ~/gcl-pendulum/Tools/setup.sh
 ```
 
+## 実験手順
+実験手順は
+[Experiment](https://github.com/ku-gcl/gcl-pendulum/wiki/Experiment)
+を参考にしてください。
 
-# 参考文献
+## 参考文献
 本プロジェクトでは、以下の文献を参考にさせていただきました。
 
 - [トランジスタ技術2019年7月号](https://toragi.cqpub.co.jp/tabid/892/Default.html)
