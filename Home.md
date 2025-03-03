@@ -1,5 +1,4 @@
-Welcome to the gcl-pendulum wiki!
-これは、GCLで作成した倒立振子のWikiです。
+GCLで作成した倒立振子のWikiです。
 
 <img src="https://github.com/ku-gcl/gcl-pendulum/blob/master/document/figure/pendulum.jpg" width="70%" />
 
