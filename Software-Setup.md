@@ -1,7 +1,62 @@
-## Raspberry Piの初期設定
-### Ubuntuのインストール
-できるだけ、ユーザー名は`ubuntu`にしてください。
+## 要件
+- Ubuntu 20.04 running on Raspberry Pi 4B
+- with 32GB SD card
 
+## Raspberry Piの初期設定
+### UbuntuをSDカードにインストール
+> [!IMPORTANT]
+> できるだけ、ユーザー名は`ubuntu`にしてください。
+
+1. 以下のサイトからRaspberry Pi用のSDカードフォーマッタ`Raspberry Pi Imager`をダウンロードする。
+    [Raspberry Pi OS – Raspberry Pi](https://www.raspberrypi.com/software/]
+1. ダウンロードが完了したら、Raspberry Pi Imagerを開く。
+    <img src="https://github.com/user-attachments/assets/2c11cff6-746b-4030-a952-777482e48478" width="70%"/>
+1. `デバイスを選択`から使用するRaspberry Piを選択する。
+1. `OSを選択`を押し、上から5番目にある`Other genera-purpose OS`を選択。
+
+    <img src="https://github.com/user-attachments/assets/c6eddedc-c455-4f3f-80e6-7769692a5085" width="70%" />
+1. `Ubuntu`を選択。
+
+    <img src="https://github.com/user-attachments/assets/5410587c-d27c-4749-930f-bf65059bdcbe" width="70%" />
+1. `Ubuntu Server 20.04.5 LTS (64bit)`を選択。
+
+    <img src="https://github.com/user-attachments/assets/5aa6a033-7559-4cea-934a-97613a04fa3d" width="70%" />
+1. PCにSDカードを挿し、`ストレージを選択`から使用するSDカードを選択する。
+1. `次へ`行き、`Would you like to apply OS customization settings?`と聞かれるので、`設定を編集する`をクリック
+    <img src="https://github.com/user-attachments/assets/42a0e3b4-f1c9-4c39-8645-63972dc17cb6" width=70% />
+1. 以下の設定を行う。Wi-FiのSSIDやパスワードが自分が使用するWi-FiのSSIDとパスワードに変更すること。
+
+    <img src="https://github.com/user-attachments/assets/58c2d2cf-9ea6-47ec-a71f-0391087169fc" width="30%" />
+    <img src="https://github.com/user-attachments/assets/9004ace3-f0b8-4d37-9bbe-768af5dee79f" width="30%" />
+    <img src="https://github.com/user-attachments/assets/0636a714-920f-416e-adfa-236cdd88a3c9" width="30%" />
+
+1. 設定を保存し、インストールを開始する。恐らく5分ほどでSDカードへのインストールが終了する。
+
+### Ubuntu desktopのインストール
+SDカードのインストールが終わったら、SDをRaspberry Piに挿入し、起動する。
+
+> [!IMPORTANT]
+> ネットワーク接続が必要なので、Raspberry PiにEthernet（有線）を接続しておくこと！
+
+起動したら、以下のコマンドを実行し、Ubuntu desktopをインストールする。
+
+```bash
+# Ethernetに接続しておくこと
+sudo apt update
+sudo apt install -y ubuntu-desktop
+```
+
+途中、以下の表示が出てきたら、これは自動更新をしているということ。10分ほど待っておけば、終わるのでおとなしく待っておく。
+
+```bash
+Waiting for cache lock: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 7627 (unattended-upgr)
+```
+
+再起動したら、Ubuntu Desktopが使用できるようになる。
+
+#### 参考
+- [Raspberry PiにUbuntu 20.04をインストール](https://zenn.dev/karaage0703/articles/d99d874ff750d8)
+- [ubuntu22.04でインストール系のコマンドを実行するとこうなります](https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13270390473)
 
 ### 固定IP化
 GCLの研究室のWi-Fiを使用する場合は、以下の設定で固定IP化することができる。
