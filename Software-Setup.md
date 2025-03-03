@@ -86,7 +86,7 @@ DNS: 192.168.1.1
 - その後、再起動し、IPアドレスが設定したアドレスになっているか確認。
 
 > [!NOTE]
-> [Raspberry pi ubuntu ip固定をする](https://qiita.com/saturnus141421356/items/f2984edaed7d6cf4462b)のように、netplanを使用し固定IP化する方法もあります。しかし、複数のWi-Fiを使用する場合、Wi-Fiごとに固定IPを設定したのですが、その方法が分からなかったため、今回はGUIを使用して固定IPを設定しました。
+> [Raspberry pi ubuntu ip固定をする](https://qiita.com/saturnus141421356/items/f2984edaed7d6cf4462b)のように、netplanを使用し固定IP化する方法もあります。しかし、複数のWi-Fiで固定IPを設定する場合のnetplanの作成方法が分からなかったため、今回はGUIを使用して固定IPを設定しました。
 
 ### SDバックアップイメージの作成方法
 TODO
