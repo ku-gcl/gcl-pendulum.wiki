@@ -7,14 +7,18 @@
 
 
 ### 必要なライブラリのインストール
+解析には以下のPythonライブラリを使用します。
+- pandas
+- numpy
+- matplotlib
 
 まず、以下のコマンドを実行し、必要なライブラリをインストールします。
 
 ```bash
-pip install pandas
-pip install numpy
-pip install matplotlib
+cd ~/gcl-pendulum/Tools
+pip install -r requirements.txt
 ```
+
 
 ### パスの修正
 
