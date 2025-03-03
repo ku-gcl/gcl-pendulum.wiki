@@ -24,6 +24,7 @@
     <img src="https://github.com/user-attachments/assets/5aa6a033-7559-4cea-934a-97613a04fa3d" width="70%" />
 1. PCにSDカードを挿し、`ストレージを選択`から使用するSDカードを選択する。
 1. `次へ`行き、`Would you like to apply OS customization settings?`と聞かれるので、`設定を編集する`をクリック
+
     <img src="https://github.com/user-attachments/assets/42a0e3b4-f1c9-4c39-8645-63972dc17cb6" width=70% />
 1. 以下の設定を行う。Wi-FiのSSIDやパスワードが自分が使用するWi-FiのSSIDとパスワードに変更すること。
 
