@@ -1,5 +1,5 @@
 # Overview
-- [Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)
+- [Home](https://github.com/ku-gcl/gcl-pendulum/wiki)
 - [Experiment Method](https://github.com/ku-gcl/gcl-pendulum/wiki/Experiment)
 - [System Architecture](https://github.com/ku-gcl/gcl-pendulum/wiki/System-Architecture)
 - [Log Data](https://github.com/ku-gcl/gcl-pendulum/wiki/Log-Data)
