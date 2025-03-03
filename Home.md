@@ -38,6 +38,6 @@ source ~/gcl-pendulum/Tools/setup.sh
 
 ## 参考文献
 本プロジェクトでは、以下の文献を参考にさせていただきました。
+- 別府 伸耕. 「[月着陸船アポロに学ぶ確率統計コンピュータ](https://toragi.cqpub.co.jp/tabid/892/Default.html)」 トランジスタ技術, CQ出版株式会社, 2019年7月号.
 
-- [トランジスタ技術2019年7月号](https://toragi.cqpub.co.jp/tabid/892/Default.html)
 
