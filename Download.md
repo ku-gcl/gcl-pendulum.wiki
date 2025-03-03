@@ -8,3 +8,5 @@
     - Solidworksで作成したCADデータを置いています。未完成ですが、アセンブリしたものは`pendulum_ver2.SLDASM`です。
 
 ## gcl-pendulum Circuit design file
+
+TODO
