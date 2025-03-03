@@ -155,11 +155,12 @@ python3 calc_lqr_gain.py
 
 
 ## ログデータのダウンロード
-- VSCodeのSSHでRaspberry Piにアクセスし、ログデータを取得します。
 - データはCSV形式で出力されます。
+- VSCodeのSSHでRaspberry Piにアクセスし、CSVデータを取得します。
 
 
-
-## 終了
-- 黒ボタンと黄ボタンを同時に押し2秒待機
-- LEDの点滅が終了するまで押し続けると自動でシャットダウン
+## ログデータの解析
+解析に使用するPythonスクリプトの使用方法を
+[Analysis](https://github.com/ku-gcl/gcl-pendulum/wiki/Analysis)
+ページにまとめています。
+参考にしてください。
