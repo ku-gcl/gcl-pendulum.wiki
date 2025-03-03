@@ -2,7 +2,7 @@ GCLで作成した倒立振子のWikiです。
 
 <img src="https://github.com/ku-gcl/gcl-pendulum/blob/master/document/figure/pendulum.jpg" width="70%" />
 
-glc-pendulumの使用方法については、[Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)を参照してください。
+<!-- glc-pendulumの使用方法については、[Overview](https://github.com/ku-gcl/gcl-pendulum/wiki/Overview)を参照してください。-->
 
 ## 要件
 - Ubuntu 20.04 running on Raspberry Pi 4B
