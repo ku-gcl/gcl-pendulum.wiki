@@ -24,7 +24,7 @@ git clone https://github.com/ku-gcl/gcl-pendulum.git
 ```
 
 [こちら](https://github.com/ku-gcl/gcl-pendulum/wiki/Software-Setup#%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AE%E4%BF%AE%E6%AD%A3)
-のページを参考に`setup.sh`内のホームディレクトリの編集してください。
+のページを参考にホームディレクトリの編集してください。
 その後、以下のセットアップスクリプトを実行。
 
 ```bash
