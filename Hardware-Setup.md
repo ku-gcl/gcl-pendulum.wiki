@@ -111,7 +111,8 @@ DRokレギュレータの詳細は下記ページを参照してください。
 
 ## 回路の製作
 ### 回路図
-<img src="https://github.com/user-attachments/assets/0400de1f-c2e2-44d7-8ab1-ab01819b1af0" width="50%" />
+<!-- <img src="https://github.com/user-attachments/assets/0400de1f-c2e2-44d7-8ab1-ab01819b1af0" width="50%" /> -->
+<img src="https://github.com/user-attachments/assets/8f72ac29-df9f-4859-b9b9-bdd06f75b33d" width="50%" />
 
 
 ### 回路のはんだ付け作業
