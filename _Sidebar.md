@@ -15,7 +15,7 @@
 
 # Tools
 - [Simulation](https://github.com/ku-gcl/gcl-pendulum/wiki/Simulation)
-- [Analysis](https://github.com/ku-gcl/gcl-pendulum/wiki/Analysis)
+<!-- - [Analysis](https://github.com/ku-gcl/gcl-pendulum/wiki/Analysis)-->
 - [Real-Time Monitor](https://github.com/ku-gcl/gcl-pendulum/wiki/Real%E2%80%90time-Monitor)
 - [Download](https://github.com/ku-gcl/gcl-pendulum/wiki/Download)
 
