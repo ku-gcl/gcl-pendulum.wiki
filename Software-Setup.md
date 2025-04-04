@@ -3,7 +3,8 @@
 ### VSCodeでのSSH
 自分のPCにVisual Studio Codeをインストールし、`Remote SSH`を使用できるようにする。
 
-[Visual Studio Code で Remote SSH する。](https://qiita.com/nlog2n2/items/1d1358f6913249f3e186)
+- [SSH Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/SSH-Setup)
+- [Visual Studio Code で Remote SSH する。](https://qiita.com/nlog2n2/items/1d1358f6913249f3e186)
 
 
 ## プログラムのセットアップ
