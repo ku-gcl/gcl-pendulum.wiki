@@ -1,8 +1,8 @@
 ## 動作確認方法
 ### 制御開始
 1. バッテリを入れ動作できるように準備します。
-1. MotorのスイッチをONにします。
-1. RPiのスイッチをONにします。
+1. Motorのスイッチ（左側のスイッチ）をONにします。
+1. RPiのスイッチ（右側のスイッチ）をONにします。
 1. 1分ほど待ったら、黄色のLEDが点灯します。点灯したら準備完了です。
 
     <img src="https://github.com/user-attachments/assets/d1ac1a2c-bff2-471e-a644-de964a0b1cd4" width="40%" />
