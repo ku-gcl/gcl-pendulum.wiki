@@ -1,4 +1,8 @@
 ## SSHの接続
+振子との通信はSSH接続を使用します。
+SSH接続には、VSCodeというエディタを使用します。
+接続方法は、[SSH Setup](https://github.com/ku-gcl/gcl-pendulum/wiki/SSH-Setup)で説明していますので、こちらを参考に接続してください。
+
 
 ## ゲインの算出
 gcl-pendulumのメインコードでは、ゲインを`gcl-pendulum/param/gain.json`から読み込みます。
