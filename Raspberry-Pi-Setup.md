@@ -2,6 +2,7 @@
 - Raspberry Pi 4 Model B
 - 32GB以上のmicro SD card
     - 例: [SanDisk microSD 32GB](https://www.amazon.co.jp/dp/B0B21BXZ6V)
+- Ubuntu 20.04（後々の手順でServer→Desktop版にアップデート）
 
 ## Raspberry Piの初期設定
 ### UbuntuをSDカードにインストール
