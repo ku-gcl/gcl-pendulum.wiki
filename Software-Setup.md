@@ -148,6 +148,7 @@ source Tools/setup.sh
     - pendulum.service（ボタン動作を監視するスクリプト）
 - C++コードのコンパイル
 
+### Pythonパッケージのインストール
 次に、以下のコマンドで、シミュレーションに必要なPythonパッケージをインストールします。
 
 ```bash
