@@ -72,6 +72,21 @@ python3 calc_pole_gain.py
 
 まず、`gcl-pendulum/Tools/simulation/calc_lqr_gain.py`を開きます。
 そして、以下の部分に状態量に関する重み $Q$ と制御入力に関する重み $R$ を入力します。
+ここで、状態量 $x$ は以下のベクトルで定義します。
+
+```math
+x=\begin{bmatrix}\theta_p & \dot \theta_p & \theta_w & \dot \theta_w\end{bmatrix}
+```
+
+ただし、
+$\theta_p$ は振子本体の姿勢角、
+$\dot \theta_p$ は振子本体の姿勢角速度、
+$\theta_w$ は車輪回転角度、
+$\dot \theta_w$ は車輪回転角速度
+です。
+
+したがって、 $Q$ は、　$x$ のそれぞれの要素に対応するように設定します。
+
 
 ```calc_lqr_gain.py
 # calc_lqr_gain.py
@@ -79,7 +94,7 @@ from InvertedPendulum import InvertedPendulum
 import numpy as np
 
 # LQR のパラメータ
-Q = np.diag([10, 10, 1, 1])
+Q = np.diag([10, 10, 1, 1])    # theta_p, dtheta_p, theta_w, dtheta_wの順番
 R = 1.0
 ```
 
