@@ -149,11 +149,26 @@ source Tools/setup.sh
 - C++コードのコンパイル
 
 ### Pythonパッケージのインストール
-次に、以下のコマンドで、シミュレーションに必要なPythonパッケージをインストールします。
+次に、以下のコマンドで、シミュレーションに必要なPythonパッケージ（numpy, matplotlib, pandas, control）をインストールします。
+Raspberry Piの場合は、以下のコマンドでインストールしてください。
+Raspberry Piの場合、`pip`で`pandas`をインストールすると、非常に時間がかかったため、`apt-get`を使用してインストールします。
 
 ```bash
+# Raspberry Piの場合
+cd ~/gcl-pendulum
+source Tools/requirements.sh
+```
+
+その他、デスクトップPCでは以下のコマンドでインストールしてください。
+
+```bash
+# その他、デスクトップPCの場合
+
+sudo apt-get update
+sudo apt install -y python3-pip
+
 cd ~/gcl-pendulum/Tools
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 インストールが終了したら、以下のコマンドで再起動してください。
