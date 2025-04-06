@@ -1,6 +1,6 @@
 ## System Overview
-- システムの全体像を図で示す。
 
+<img src="https://github.com/user-attachments/assets/8fb145fc-aacd-4949-bcbb-aea68168c71d" width=50% />
 
 ## 動作のフローチャート
 この倒立振子システムの制御のフローチャートを以下の図に示します。
