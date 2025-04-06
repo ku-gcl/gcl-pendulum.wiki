@@ -198,8 +198,18 @@ config.txt を編集
 
 ...
 
+[all]
+# Enable the audio output, I2C and SPI interfaces on the GPIO header. As these
+# parameters related to the base device-tree they must appear *before* any
+# other dtoverlay= specification
+dtparam=audio=on
+dtparam=i2c_arm=on
+dtparam=spi=on
+
+######### これを追加 ##############
 # turn power LED into heartbeat
 dtparam=pwr_led_trigger=heartbeat
+#################################
 
 ```
 
@@ -220,5 +230,25 @@ sudo g++ -std=c++17 -o /usr/local/bin/gcl-pendulum/PENDULUM ~/gcl-pendulum/src/*
 sudo g++ -o /usr/local/bin/gcl-pendulum/PENDULUM_CLEANUP ~/gcl-pendulum/Tools/cleanup.cpp -lpigpiod_if2 -lrt
 ```
 
+## gitの操作
+### プログラムを修正した場合
 
+プログラムを修正したら、GitHubに変更を反映します。
+
+```bash
+cd ~/gcl-pendulum
+git add .
+git commit -m "COMMIT_MESSAGE"    # COMMIT_MESSAGEには、修正内容を書いて下さい
+git push origin master
+```
+
+### プログラムの修正を反映する場合
+
+他の人がGitHubに修正を投げた際、他の機器では、その修正をGitHubを通して反映することができます。
+以下のコマンドで実行します。
+
+```bash
+cd ~/gcl-pendulum
+git pull origin master
+```
 
