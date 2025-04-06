@@ -156,7 +156,7 @@ python3 calc_lqr_gain.py
 以下に手順を簡単に示します。
 ### 制御開始
 1. 各ケーブルが接続されているか確認します。
-    Motor1（左）のケーブルは、上側に、Motor2（右）のケーブルが下側に接続します。
+    Motor1（左）のケーブルは、上側に、Motor2（右）のケーブルは下側に接続します。
 
     <img src="https://github.com/user-attachments/assets/6b0e1ff5-8971-4bec-a669-f1b7534b1ed8" width=30%/>
 1. バッテリを入れ動作できるように準備します。
