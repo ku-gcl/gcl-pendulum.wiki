@@ -153,11 +153,14 @@ source Tools/setup.sh
 Raspberry Piの場合は、以下のコマンドでインストールしてください。
 Raspberry Piの場合、`pip`で`pandas`をインストールすると、非常に時間がかかったため、`apt-get`を使用してインストールします。
 
+#### Raspberry Piの場合
+
 ```bash
-# Raspberry Piの場合
 cd ~/gcl-pendulum
 source Tools/requirements.sh
 ```
+
+#### PCの場合
 
 その他、デスクトップPCでは以下のコマンドでインストールしてください。
 
