@@ -160,8 +160,8 @@ cd ~/gcl-pendulum
 source Tools/requirements.sh
 ```
 
-#### PCの場合
-
+<details>
+<summary><h4>PCの場合（ここを押すとコマンドが開きます）</h4></summary>
 その他、デスクトップPCでは以下のコマンドでインストールしてください。
 
 ```bash
@@ -173,6 +173,8 @@ sudo apt install -y python3-pip
 cd ~/gcl-pendulum/Tools
 pip3 install -r requirements.txt
 ```
+</details>
+
 
 インストールが終了したら、以下のコマンドで再起動してください。
 
