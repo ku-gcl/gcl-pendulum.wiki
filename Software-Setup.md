@@ -230,6 +230,16 @@ sudo g++ -std=c++17 -o /usr/local/bin/gcl-pendulum/PENDULUM ~/gcl-pendulum/src/*
 sudo g++ -o /usr/local/bin/gcl-pendulum/PENDULUM_CLEANUP ~/gcl-pendulum/Tools/cleanup.cpp -lpigpiod_if2 -lrt
 ```
 
+
+使用しているGCCのバージョンは、9.4.0で、GCCが7.1以上だと、`nlohmann`のWarningがたくさん出るので、コンパイル時に`-Wno-psabi`をつけるとWarningを非表示にしてくれる。
+
+```bash
+sudo g++ -std=c++17 -o /usr/local/bin/gcl-pendulum/PENDULUM ~/gcl-pendulum/src/*.cpp -lpigpiod_if2 -lrt -pthread -Wno-psabi
+```
+
+参考: [C++でjsonデータを取り扱う](https://elsammit-beginnerblg.hatenablog.com/entry/2021/07/17/205235)
+
+
 ## gitの操作
 ### プログラムを修正した場合
 
