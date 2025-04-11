@@ -45,7 +45,7 @@ theta_p_dot_kf | KFでの姿勢角速度推定値 | rad/s | ✓
 theta_w_kf | KFでの車輪回転角度推定値 | rad | ✓
 theta_w_dot_kf | KFでの車輪回転角速度推定値 | rad/s | ✓
 log_motor_value | 制御入力（指令電圧） | V | ✓
-log_motor_direction | モータの回転方向 | - | ✓
+log_motor_direction | モータの回転方向 | - | x
 log_pwm_duty | デューティー比 | % | x
 
 
