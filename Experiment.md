@@ -190,7 +190,7 @@ python3 calc_lqr_gain.py
 ログデータの内容は[Log Data](https://github.com/ku-gcl/gcl-pendulum/wiki/Log-Data)を参照してください。
 
 ## トラブルシューティング
-### SSHが接続できない
+<details><summary><h3>SSHが接続できない</h3></summary>
 自分のPCのターミナルを開いて、以下のコマンドを実行してください。
 そもそも通信できているのか確認するコマンドです。
 
@@ -218,7 +218,7 @@ ssh-keygen -R 192.168.1.202
 ```
 
 これで、再度VSCodeでSSH接続してみてください。
-
+</details>
 
 <!-- ## ログデータの解析
 解析に使用するPythonスクリプトの使用方法を
