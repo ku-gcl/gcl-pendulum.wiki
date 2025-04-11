@@ -47,3 +47,14 @@ theta_w_dot_kf | KFでの車輪回転角速度推定値 | rad/s | ✓
 log_motor_value | 制御入力（指令電圧） | V | ✓
 log_motor_direction | モータの回転方向 | - | ✓
 log_pwm_duty | デューティー比 | % | x
+
+
+## レポート
+レポートでは、ExcelやMATLAB、Pythonなどでデータをプロットして、結果を考察してください。
+
+
+<img src="https://github.com/user-attachments/assets/62ab0fa2-5404-43c6-b926-13c8e7a7dc9c" width="40%" />
+<img src="https://github.com/user-attachments/assets/d665483b-abc4-439e-a193-30d43b77337d" width="40%" />
+<img src="https://github.com/user-attachments/assets/2e8b53eb-41e3-426e-9a36-49961dbf6dd4" width="40%" />
+<img src="https://github.com/user-attachments/assets/58f049c2-f2c5-41f3-a4db-74c9f627361b" width="40%" />
+<img src="https://github.com/user-attachments/assets/820b6c55-9813-4b80-a641-980790dc152d" width="40%" />
