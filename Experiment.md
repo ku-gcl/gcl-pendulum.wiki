@@ -186,8 +186,42 @@ python3 calc_lqr_gain.py
 - VSCodeのSSHでRaspberry Piにアクセスし、CSVデータを取得します。
 
 
-## ログデータの解析
+## ログデータの内容
+ログデータの内容は[Log Data](https://github.com/ku-gcl/gcl-pendulum/wiki/Log-Data)を参照してください。
+
+## トラブルシューティング
+### SSHが接続できない
+自分のPCのターミナルを開いて、以下のコマンドを実行してください。
+そもそも通信できているのか確認するコマンドです。
+
+```bash
+ping 192.168.1.201 # or ping 192.168.1.202
+```
+
+以下のような応答があれば通信できています。
+
+```bash
+64 bytes from 192.168.1.32: icmp_seq=0 ttl=64 time=0.253 ms
+64 bytes from 192.168.1.32: icmp_seq=1 ttl=64 time=0.163 ms
+```
+
+ここで、そもそも返答がない場合は、Wi-Fiに接続されていない可能性が高いです。
+Raspberry Piをディスプレイに接続し、Wi-Fiに接続してください。
+また、gcl-pendulumのipアドレス（192.168.1.201, 202）が他の機器に使用されている場合も正常にWi-Fi接続できないため、Wi-Fiを再起動するなどしてください。
+
+次に、以下のコマンドで、SSHの接続情報を更新してみてください。
+
+```bash
+ssh-keygen -R 192.168.1.201
+# or
+ssh-keygen -R 192.168.1.202
+```
+
+これで、再度VSCodeでSSH接続してみてください。
+
+
+<!-- ## ログデータの解析
 解析に使用するPythonスクリプトの使用方法を
 [Analysis](https://github.com/ku-gcl/gcl-pendulum/wiki/Analysis)
 ページにまとめています。
-参考にしてください。
+参考にしてください。 -->
