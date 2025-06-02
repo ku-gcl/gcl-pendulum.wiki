@@ -10,7 +10,7 @@
 > できるだけ、ユーザー名は`ubuntu`にしてください。
 
 1. 以下のサイトからRaspberry Pi用のSDカードフォーマッタ`Raspberry Pi Imager`をダウンロードする。
-    [Raspberry Pi OS – Raspberry Pi](https://www.raspberrypi.com/software/]
+   [Raspberry Pi OS – Raspberry Pi](https://www.raspberrypi.com/software/)
 1. ダウンロードが完了したら、Raspberry Pi Imagerを開く。
     <img src="https://github.com/user-attachments/assets/2c11cff6-746b-4030-a952-777482e48478" width="70%"/>
 1. `デバイスを選択`から使用するRaspberry Piを選択する。
